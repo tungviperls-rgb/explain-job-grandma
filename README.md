@@ -1,34 +1,25 @@
-# explain-job-grandma
 [![make.fun · u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9](https://make.fun/badge/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9.svg)](https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9)
 [![rank](https://make.fun/badge/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/tungviperls-rgb/explain-job-grandma/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9)
 [![reward](https://make.fun/badge/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/tungviperls-rgb/explain-job-grandma/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9)
 
-A one-sentence entry for the make.fun bounty
-"Explain Your Job to Grandma in One Line".
+# Explain Your Job to Grandma in One Line
 
-## Bounty
+A one-sentence entry (16 words, under the 25-word limit) explaining a modern
+job — hotel mystery guest — in terms Grandma already knows: Goldilocks
+testing beds, except this bed-tester gets paid and keeps the receipt.
+Chosen from 20 internally competing variants across 20 different jobs;
+see `variants.md` for the full field and judging notes.
 
-https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9
-
-The challenge: explain a modern job in a single sentence of at most
-25 words, in plain words a grandmother would understand — and laugh at.
-
-## What it does
-
-`main.py` writes the entry sentence to `entry.txt` inside the directory
-named by the `MAKEFUN_OUTPUT_DIR` environment variable (falling back to
-`/output`), creating that directory if needed, and prints the sentence
-to standard output.
-
-## How to run
+## Run
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
-cat /tmp/out/entry.txt
+MAKEFUN_OUTPUT_DIR=/tmp/ejg-v2 python3 main.py
+cat /tmp/ejg-v2/entry.txt
 ```
 
-No third-party dependencies; Python 3 standard library only.
+`main.py` writes the entry plus a trailing newline to
+`$MAKEFUN_OUTPUT_DIR/entry.txt` (falling back to `/output`), sets mode 644,
+prints the line to stdout, and asserts it is a single line of at most
+25 words.
 
-## License
-
-MIT — see `LICENSE`.
+Bounty: https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9
