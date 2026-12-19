@@ -1,57 +1,47 @@
-# Explain Your Job to Grandma in One Line — v2 variants
+# Explain Your Job to Grandma in One Line — v3 variants
 
-V1 (already submitted, streamer): "For a living, I eat noodles on camera while three thousand strangers send money to hear me say their names."
-V2 must be a completely different job/scene — no streamer, no eating on camera.
+Contest: u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9
+Gate: one line, at most 25 words, at most 200 chars and 200 bytes (self-imposed cap 195, plain ASCII).
+Incumbent v2 to beat: "Hotels pay me to sleep in their beds and complain, Grandma, like Goldilocks with a receipt." (16 words / 91 chars)
+Rule for v3: different modern job, different mechanism, not a rewording. Avoid crowd-default jobs/angles (influencer, streamer, hotel tester, Goldilocks, programmer fixing computers, social media manager).
 
-Gate: one sentence, at most 25 words. Length is a ceiling, not a fill target;
-~85–120 characters usually wins. Formula: one concrete scene + an action or
-piece of evidence + a short reversing closer Grandma would take literally.
+Scoring: GC = Grandma-clear, F = funny, O = original, S = specific (each /5, total /20).
+Counts are words / chars / bytes (all plain ASCII, so chars = bytes).
 
-| # | Job | Variant | Words | Chars | Bytes |
-|---|-----|---------|-------|-------|-------|
-| 1 | Content moderator | I get paid to delete strangers' swear words all day, Grandma, like washing the internet's mouth with soap. | 18 | 106 | 106 |
-| 2 | Hotel mystery guest | Hotels pay me to sleep in their beds and complain, Grandma, like Goldilocks with a receipt. | 16 | 91 | 91 |
-| 3 | App QA tester | Companies pay me to break their apps before customers do, like a toddler paid to find loose buttons. | 18 | 100 | 100 |
-| 4 | Dog walker | Rich families pay me to walk their dog and text them photos, like a babysitter, but the baby barks. | 19 | 99 | 99 |
-| 5 | AI trainer | I teach a robot to answer politely, Grandma, and it already says sorry more than your grandson. | 17 | 95 | 95 |
-| 6 | Podcast editor | I remove every 'um' from podcasts, Grandma, so strangers sound smarter than they were at breakfast. | 16 | 99 | 99 |
-| 7 | Pet-influencer manager | I dress other people's cats for photos, Grandma, and the cats earn more money than I do. | 17 | 88 | 88 |
-| 8 | House/plant sitter | Strangers pay me to water their plants on holiday, Grandma; ferns gossip less than the neighbours. | 16 | 98 | 98 |
-| 9 | Drone roof inspector | I fly a tiny helicopter over roofs to find leaks, Grandma, so nobody climbs a ladder in the rain. | 19 | 97 | 97 |
-| 10 | Ticket queueing service | People pay me to queue for concert tickets online, Grandma, like holding a place at the market. | 17 | 95 | 95 |
-| 11 | Social-media manager | I write love letters for a dentist's Instagram, Grandma, mostly telling strangers to floss daily. | 15 | 97 | 97 |
-| 12 | Online tutor | Kids in America pay me to teach maths at midnight, Grandma, while their parents think I'm a cartoon. | 18 | 100 | 100 |
-| 13 | Cybersecurity analyst | I guard company computers from thieves I've never seen, Grandma, like a night watchman for invisible doors. | 17 | 107 | 107 |
-| 14 | Wedding livestreamer | Brides pay me to film their wedding on a phone, Grandma, so aunties abroad can cry in real time. | 19 | 96 | 96 |
-| 15 | Pet-food taster | I taste dog food for a factory, Grandma, and spit it out before the dogs have to. | 17 | 81 | 81 |
-| 16 | Gaming coach / paid opponent | Grown men pay me to lose at video games politely, Grandma, so their children think Dad is brilliant. | 18 | 100 | 100 |
-| 17 | Virtual travel assistant | I arrange rich people's holidays by message, Grandma, then watch their beach photos from my kitchen. | 16 | 100 | 100 |
-| 18 | Mystery shopper | Shops pay me to pretend to steal, Grandma, just to check whether anyone is actually watching. | 16 | 93 | 93 |
-| 19 | GPS voice artist | I whisper directions into car speakers, Grandma, and drivers obey me more than their own wives. | 16 | 95 | 95 |
-| 20 | Funeral livestreamer | Funeral homes pay me to livestream goodbyes, Grandma, so grandchildren overseas can attend in pyjamas. | 15 | 102 | 102 |
+| # | Modern job | Line | W/C/B | GC | F | O | S | Total |
+|---|------------|------|-------|----|---|---|---|-------|
+| 1 | AI data annotator | I teach your phone what a cat is, Grandma, by clicking 3,000 cats before lunch. | 15/79/79 | 5 | 4 | 4 | 5 | 18 |
+| 2 | Conversational-AI trainer | I teach the bank's robot 200 ways to say sorry, Grandma, so the bank never has to. | 17/82/82 | 5 | 5 | 5 | 5 | 20 |
+| 3 | Ethical hacker | Banks pay me to break into their computers, Grandma, then leave a note: 'Your password was password123.' | 17/104/104 | 5 | 4 | 3 | 5 | 17 |
+| 4 | GPS voice actor | I record myself saying 'turn left' 900 times, Grandma, so your car can boss you around politely. | 17/96/96 | 5 | 4 | 4 | 5 | 18 |
+| 5 | Prompt engineer | I talk politely to a computer, Grandma, so it draws cats instead of six-fingered babies. | 15/88/88 | 4 | 4 | 4 | 4 | 16 |
+| 6 | Content moderator | I watch strangers' worst videos all day, Grandma, so your phone only shows you soup recipes. | 16/92/92 | 4 | 4 | 4 | 3 | 15 |
+| 7 | Drone wedding photographer | I fly a camera over weddings, Grandma, so nobody climbs a tree for the group photo. | 16/83/83 | 5 | 3 | 3 | 3 | 14 |
+| 8 | Esports coach | I coach teenagers to win video games, Grandma, and bench them if they skip homework. | 15/84/84 | 5 | 4 | 3 | 3 | 15 |
+| 9 | Podcast editor | I cut every 'um' from strangers talking, Grandma, 412 ums yesterday, so they sound smarter than us. | 17/99/99 | 4 | 4 | 4 | 5 | 17 |
+| 10 | UX researcher | I watch strangers tap the wrong button, Grandma, then move it where their thumbs wanted it. | 16/91/91 | 4 | 3 | 4 | 3 | 14 |
+| 11 | SEO specialist | I rearrange words so Google introduces us first, Grandma, like bribing the village matchmaker. | 14/94/94 | 3 | 4 | 4 | 3 | 14 |
+| 12 | Cloud architect | I rent invisible warehouses for other people's photos, Grandma, and charge by the shelf. | 14/88/88 | 4 | 3 | 4 | 3 | 14 |
+| 13 | App food courier | An app sends me soup across town, Grandma, and grades me if the soup arrives sad. | 16/81/81 | 5 | 3 | 3 | 3 | 14 |
+| 14 | Smart-home installer | I teach lightbulbs to listen, Grandma, so you can scold the lamp instead of getting up. | 16/87/87 | 5 | 4 | 3 | 3 | 15 |
+| 15 | Online exam proctor | I watch students through webcams, Grandma, catching cheaters who whisper to their houseplants. | 13/94/94 | 4 | 4 | 4 | 3 | 15 |
+| 16 | Metaverse wedding planner | I plan weddings inside video games, Grandma, where the cake is pretend but the bill is real. | 17/92/92 | 4 | 4 | 4 | 3 | 15 |
+| 17 | Dog-walking app walker | Strangers pay me to walk their dogs, Grandma, and send photos proving the dog forgave them. | 16/91/91 | 5 | 3 | 2 | 3 | 13 |
+| 18 | App QA tester | I tap every button in new apps, Grandma, hunting the one that makes the whole thing faint. | 17/90/90 | 4 | 3 | 3 | 2 | 12 |
+| 19 | Sleep-app storyteller | I read bedtime stories to adults through an app, Grandma, and charge extra if they snore. | 16/89/89 | 5 | 4 | 4 | 3 | 16 |
+| 20 | Crypto miner | My computer digs for invisible coins all night, Grandma, and mostly finds a higher electric bill. | 16/97/97 | 4 | 4 | 3 | 3 | 14 |
+| 21 | AI subtitle corrector | I fix subtitles robots wrote, Grandma, especially when 'soup' somehow becomes 'subpoena'. | 12/89/89 | 4 | 4 | 4 | 4 | 16 |
+| 22 | Virtual-farm caretaker | I water virtual farms for busy gamers, Grandma, so their pretend tomatoes never die. | 14/84/84 | 4 | 3 | 4 | 3 | 14 |
 
-## Internal judging (humour + relatable + original)
+## Winner: #2 — conversational-AI trainer
 
-- Strongest runners-up: #1 (soap-in-the-mouth is exactly Grandma's own
-  punishment, so the closer lands literally), #7 (cats out-earning their
-  manager is a clean status reversal), #15 (gross, vivid, very short), and
-  #4 (babysitter-but-it-barks is instantly pictured).
-- Weaker: #13 and #5 lean on the crowd-default computer/robot explanations;
-  #10 and #17 explain clearly but the closer only restates the scene;
-  #20 is relatable but the tone risks reading sad rather than funny in a
-  pair comparison; #14 is close to v1's camera-for-strangers territory.
+> I teach the bank's robot 200 ways to say sorry, Grandma, so the bank never has to.
 
-## Winner: #2
+17 words / 82 chars / 82 bytes — inside the 82–160 byte sweet spot, well under the 25-word and 195-char caps.
 
-"Hotels pay me to sleep in their beds and complain, Grandma, like Goldilocks with a receipt."
-
-16 words / 91 characters / 91 bytes — comfortably under the 25-word gate
-with margin, in the winning length band without padding.
-
-Why it wins: a genuinely modern gig job (hotel mystery guest / reviewer)
-that the crowd is unlikely to pick, explained through a fairy tale Grandma
-herself told — she pictures Goldilocks testing beds, which is literally the
-job. One concrete scene (sleeping in hotel beds), one action (complaining),
-and a short reversing closer: unlike Goldilocks, this bed-tester is paid and
-keeps the receipt. No stacked details, no default "I work with computers",
-and a completely different job and scene from v1's streamer.
+Why it beats v2:
+- Different job and mechanism: v2 is a hotel tester with a fairy-tale simile (Goldilocks + receipt); v3 is a chatbot trainer with an institutional reversal — the apology is outsourced to a robot so the bank itself never apologizes. No shared angle, no rewording.
+- Grandma-clear without jargon: bank, robot, sorry — she has met all three, most likely while on hold with the bank, which is exactly the shared experience the punchline cashes in.
+- One scene, one second party causing the consequence (the bank), one short reversing closer ("so the bank never has to") that re-reads the whole line.
+- Specific detail without piling up: the number 200 does the evidence work alone; the line stays lean at 82 bytes instead of filling the budget.
+- First-person voice, plain ASCII, and the joke lands on the final word rather than trailing off after the simile, which gives it the edge in a blind pairwise read against v2's softer ending.
